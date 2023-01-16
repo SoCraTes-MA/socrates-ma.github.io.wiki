@@ -23,7 +23,7 @@ There are a lot of opportunities to spend your time. Starting with simple chilli
 
 The conference usually starts on Fridays at 17h00 and ends Sundays at 16h00. The rooms at the castle at the facility are usually available at 16h00 on Friday.
 
-[Agenda for March 2022 session]()  
+[Agenda for March 2022 session](https://github.com/SoCraTes-MA/socrates-ma.github.io/wiki/March-2022---Workshops)  
 [Agenda for March 2023 - upcoming]()
 
 ## Sponsors and Knowledge partners
@@ -31,7 +31,7 @@ The conference usually starts on Fridays at 17h00 and ends Sundays at 16h00. The
 The event is non-profit, supported by corporations sharing values of Engineering Excellence.
 
 [Sponsors & Knowledge Partners 2022](https://github.com/SoCraTes-MA/socrates-ma.github.io/wiki/SoCraTes-2022---Knowledge-Partner-&-Sponsors)    
-[Sponsors & Knowledge Partners 2023]() 
+[Sponsors & Knowledge Partners 2023 - upcoming]() 
 
 
 ## Values
