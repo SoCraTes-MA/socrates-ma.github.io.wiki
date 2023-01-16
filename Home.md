@@ -71,7 +71,8 @@ You can find out more info about SoCraTes and sisters at the links below:
 - [I T.A.K.E. Unconference](http://itakeunconf.com) [Twitter](https://twitter.com/itakeunconf)
 
 ## Social Media Contacts
-- [LinkedIn]
-- [Twitter]
+- [LinkedIn](https://www.linkedin.com/company/moroccansoftwarecrafters/)
+- [Twitter - SoCraTes_MA](https://mobile.twitter.com/socrates_ma)
 - [Instagram]
+- [Meetup](https://www.meetup.com/fr-FR/Software-Craftsmanship-Club-ma/)
 
