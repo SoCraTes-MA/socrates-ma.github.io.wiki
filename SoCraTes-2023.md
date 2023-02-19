@@ -4,7 +4,7 @@
 
 Time | Activity | Description
 -- | -- | --
-14:00 | Check-in | Receiving and welcoming attendees
+16:00 | Check-in | Receiving and welcoming attendees
 18:00 | Introductions | Introduction speeches by SoCraTes, Partner, and Sponsors.
 18:45 | Opening Circle | The facilitator will present the activities and the rules. Then he will organize a small team building to break the ice
 20:00 | Dinner | We have a good dinner all together
