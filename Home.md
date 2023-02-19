@@ -31,7 +31,7 @@ The conference usually starts on Fridays at 17h00 and ends Sundays at 16h00. The
 The event is non-profit, supported by corporations sharing values of Engineering Excellence.
 
 [Sponsors & Knowledge Partners 2022](https://github.com/SoCraTes-MA/socrates-ma.github.io/wiki/SoCraTes-2022---Knowledge-Partner-&-Sponsors)    
-[Sponsors & Knowledge Partners 2023 - upcoming]() 
+[Sponsors & Knowledge Partners 2023 - upcoming](https://github.com/SoCraTes-MA/socrates-ma.github.io/wiki/SoCraTes-2023) 
 
 
 ## Values
