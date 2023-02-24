@@ -4,9 +4,10 @@
 
 Time | Activity | Description
 -- | -- | --
-16:00 | Check-in | Receiving and welcoming attendees
-18:00 | Introductions | Introduction speeches by SoCraTes, Partner, and Sponsors.
-18:45 | Opening Circle | The facilitator will present the activities and the rules. Then he will organize a small team building to break the ice
+14:00 | Check-in | Receiving and welcoming attendees
+16:00 | Introductions | Introduction speeches by SoCraTes, Partner, and Sponsors.
+17:00 | Opening Circle | The facilitator will present the activities and the rules. Then he will organize a small team building to break the ice
+18:00 | Marketplace | Time to propose session’s subjects and pick a slot for the session on the marketplace
 20:00 | Dinner | We have a good dinner all together
 
 <br class="Apple-interchange-newline">
@@ -16,8 +17,7 @@ Time | Activity | Description
 Time | Activity | Description
 -- | -- | --
 Between 07:00 & 08:00 | Breakfast | Time to have a breakfast
-09:00 | Marketplace | Time to propose session’s subjects and pick a slot for the session on the marketplace
-10:00 | Sessions | 1-hour sessions (The sessions were proposed during the marketplace)
+09:00 | Sessions | 1-hour sessions (The sessions were proposed during the marketplace)
 14:00 | Lunch | Time to refuel
 16:00 | Sessions | 1-hour sessions
 Between 19:00 & 20:00 | Dinner | Time to give energy to your brain
