@@ -5,8 +5,8 @@
 Time | Activity | Description
 -- | -- | --
 15:00 | Check-in | Receiving and welcoming attendees
-16:00 | Introductions | Introduction speeches by SoCraTes, Partner, and Sponsors.
-17:00 | Opening Circle | The facilitator will present the activities and the rules. Then he will organize a small team building to break the ice
+17:00 | Introductions | Introduction speeches by SoCraTes, Partner, and Sponsors.
+18:00 | Opening Circle | The facilitator will present the activities and the rules. Then he will organize a small team building to break the ice
 18:00 | Marketplace | Time to propose session’s subjects and pick a slot for the session on the marketplace
 20:00 | Dinner | We have a good dinner all together
 
